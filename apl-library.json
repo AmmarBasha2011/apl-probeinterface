@@ -2,7 +2,7 @@
   "name": "probeinterface",
   "package": "probeinterface",
   "version": "1.0.0",
-  "title": "مكتبة probeinterface — مكتبة probeinterface للغة APL للغة APL",
+  "title": "مكتبة probeinterface للغة APL",
   "description": "مكتبة probeinterface للغة APL. كلمات عربية للغة APL تلف حزمة probeinterface.",
   "entry": "probeinterface_funcs.py",
   "license": "PSF-2.0",
