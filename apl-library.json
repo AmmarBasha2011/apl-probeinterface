@@ -1,20 +1,20 @@
 {
-  "name": "probeinterface",
-  "package": "probeinterface",
-  "version": "1.0.0",
-  "title": "مكتبة probeinterface للغة APL",
-  "description": "مكتبة probeinterface للغة APL. كلمات عربية للغة APL تلف حزمة probeinterface.",
-  "entry": "probeinterface_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "probeinterface"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "probeinterface"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-probeinterface"
+ "name": "probeinterface",
+ "package": "probeinterface",
+ "version": "1.0.0",
+ "title": "مكتبة probeinterface للغة APL",
+ "description": "هندسة المجسّات العصبية وتوصيلها بأسماء عربية: التوليد والقراءة والرسم.",
+ "entry": "probeinterface_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "probeinterface"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "probeinterface"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-probeinterface"
 }
